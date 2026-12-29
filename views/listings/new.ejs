@@ -1,0 +1,114 @@
+<% layout("/layouts/boilerplate") %>
+<div class="row mt-3">
+  <div class="col-8 offset-2">
+    <h3>Create a New Listing</h3>
+
+    <form method="POST" action="/listings" data-bs-validate="valid" novalidate>
+      <div class="mb-3">
+        <label for="title" class="form-label">Title</label>
+        <input
+          type="text"
+          id="title"
+          name="title"
+          placeholder="enter title"
+          class="form-control"
+          aria-describedby="titleFeedback"
+          required
+        />
+        <div id="titleFeedback" class="invalid-feedback">
+          Please fill this entry (enter a title).
+        </div>
+        <div class="valid-feedback">Title looks good!</div>
+      </div>
+
+      <div class="mb-3">
+        <label for="description" class="form-label">Description</label>
+        <textarea
+          id="description"
+          name="description"
+          placeholder="enter description"
+          class="form-control"
+          aria-describedby="descriptionFeedback"
+          required
+        ></textarea>
+        <div id="descriptionFeedback" class="invalid-feedback">
+          Please enter a short description.
+        </div>
+        <div class="valid-feedback">Looks good!</div>
+      </div>
+
+      <div class="mb-3">
+        <label for="image" class="form-label">Image URL</label>
+        <input
+          type="text"
+          id="image"
+          name="image"
+          placeholder="enter image URL"
+          class="form-control"
+          aria-describedby="imageFeedback"
+          required
+        />
+        <div id="imageFeedback" class="invalid-feedback">
+          Please provide a valid image URL.
+        </div>
+        <div class="valid-feedback">Image URL added!</div>
+      </div>
+
+      <div class="row">
+        <div class="mb-3 col-4">
+          <label for="price" class="form-label">Price</label>
+          <input
+            type="number"
+            id="price"
+            name="price"
+            placeholder="enter price"
+            class="form-control"
+            min="1"
+            aria-describedby="priceFeedback"
+            required
+          />
+          <div id="priceFeedback" class="invalid-feedback">
+            Please enter a valid price (minimum 1).
+          </div>
+          <div class="valid-feedback">Looks good!</div>
+        </div>
+
+        <div class="mb-3 col-8">
+          <label for="country" class="form-label">Country</label>
+          <input
+            type="text"
+            id="country"
+            name="country"
+            placeholder="enter country"
+            class="form-control"
+            aria-describedby="countryFeedback"
+            required
+          />
+          <div id="countryFeedback" class="invalid-feedback">
+            Please fill the country name.
+          </div>
+          <div class="valid-feedback">Looks good!</div>
+        </div>
+      </div>
+
+      <div class="mb-3">
+        <label for="location" class="form-label">Location</label>
+        <input
+          type="text"
+          id="location"
+          name="location"
+          placeholder="enter location"
+          class="form-control"
+          aria-describedby="locationFeedback"
+          required
+        />
+        <div id="locationFeedback" class="invalid-feedback">
+          Please enter a location.
+        </div>
+        <div class="valid-feedback">Looks good!</div>
+      </div>
+
+      <button type="submit" class="btn btn-dark add-btn mt-2">Add</button>
+    </form>
+  </div>
+</div>
